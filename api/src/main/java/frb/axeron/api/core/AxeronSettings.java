@@ -147,7 +147,7 @@ public class AxeronSettings {
     // DYNAMIC COLOR
 
     public static boolean getEnableDynamicColor() {
-        return getPreferences().getBoolean(ENABLE_DYNAMIC_COLOR, false);
+        return getPreferences().getBoolean(ENABLE_DYNAMIC_COLOR, true);
     }
 
     public static void setEnableDynamicColor(boolean enable) {
