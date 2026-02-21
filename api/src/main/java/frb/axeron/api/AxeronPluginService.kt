@@ -438,7 +438,7 @@ object AxeronPluginService {
         fun out(s: String) = onStdout(s + "\n")
         fun err(s: String) = onStderr(s + "\n")
 
-        out("Resetting AxManager")
+        out("Resetting FolkPure")
         out("at $AXERONDIR")
         out("- Removing plugins")
 

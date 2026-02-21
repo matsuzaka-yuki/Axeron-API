@@ -3,7 +3,7 @@ BASEDIR=$(dirname "$0")
 DEX="$BASEDIR"/shell_axruntime.dex
 
 if [ ! -f "$DEX" ]; then
-  echo "Cannot find $DEX, please check the tutorial in AxManager app"
+  echo "Cannot find $DEX, please check the tutorial in FolkPure app"
   exit 1
 fi
 
